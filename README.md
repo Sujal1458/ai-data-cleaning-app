@@ -2,7 +2,7 @@
 
 Upload a CSV, get a health score, approve cleaning fixes one by one, then ask questions about the data in plain English.
 
-**Live app:** [ADD-YOUR-STREAMLIT-LINK-HERE
+**Live app:** [MY-APP
 ](https://datacareai.streamlit.app/)
 
 ## What it does
